@@ -2,7 +2,9 @@
 
 Odborný komentár k slovenskému zákonu o platobných službách — základnému predpisu upravujúcemu poskytovanie platobných služieb (platobné inštitúcie, inštitúcie elektronických peňazí), platobné operácie, platobné prostriedky, transparentnosť podmienok pre platobné služby, práva a povinnosti pri poskytovaní platobných služieb, platobné systémy, ako aj dohľad Národnej banky Slovenska. Zákon nadobudol účinnosť 1. decembra 2009. Komentár pokrýva Čl. I (§ 1 – § 102, vrátane písmenných vsuviek) — **146 paragrafových jednotiek**.
 
-Konsolidované znenie k **1. 5. 2026**, zdroj [slov-lex.sk](https://www.slov-lex.sk/).
+Konsolidované znenie k **1. 5. 2026**, zdroj [slov-lex.sk](https://static.slov-lex.sk/static/SK/ZZ/2009/492/20260501.html).
+
+Komentár bol aktualizovaný na znenie účinné od 1. 5. 2026; prepracované neboli žiadne ustanovenia, pretože overením voči tomuto zneniu sa nezistila obsahová zmena žiadnej komentovanej jednotky. Budúce znenia zákona neboli ku dňu aktualizácie (23. 12. 2026) na Slov-Lexe vyhlásené.
 
 ## Obsah
 

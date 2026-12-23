@@ -4,12 +4,13 @@
 
 ## O tomto komentári
 
-Komentár vznikol **výhradne z miestne dostupných materiálov** — konsolidovaného znenia zo štátneho portálu [Slov-Lex](https://www.slov-lex.sk/) (znenie účinné od **1. 5. 2026**). Judikatúra bude doplnená neskôr, rovnako ako u sesterských komentárov na [github.com/LexaurinTheDog](https://github.com/LexaurinTheDog).
+Komentár vznikol **výhradne z miestne dostupných materiálov** — konsolidovaného znenia zo štátneho portálu [Slov-Lex](https://static.slov-lex.sk/static/SK/ZZ/2009/492/20260501.html) (znenie účinné od **1. 5. 2026**). Judikatúra bude doplnená neskôr, rovnako ako u sesterských komentárov na [github.com/LexaurinTheDog](https://github.com/LexaurinTheDog).
 
 ## Základné údaje
 
 - **Číslo:** 492/2009 Z. z., **Účinnosť od:** 1. decembra 2009
-- **Konsolidované znenie k:** 1. 5. 2026, **Zdroj:** [slov-lex.sk](https://www.slov-lex.sk/)
+- **Konsolidované znenie k:** 1. 5. 2026, **Zdroj:** [slov-lex.sk](https://static.slov-lex.sk/static/SK/ZZ/2009/492/20260501.html)
+- **Aktualizácia:** Komentár bol aktualizovaný na znenie účinné od 1. 5. 2026; prepracované neboli žiadne ustanovenia, pretože overením voči tomuto zneniu sa nezistila obsahová zmena žiadnej komentovanej jednotky. Budúce znenia zákona neboli ku dňu aktualizácie (23. 12. 2026) na Slov-Lexe vyhlásené.
 
 ## Metóda
 
