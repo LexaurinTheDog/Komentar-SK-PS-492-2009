@@ -228,6 +228,11 @@ Odsek 2 stanovuje taxatívne tri výnimky, kedy poskytovateľ smie odpísať fin
 
 Odsek 3 potvrdzuje zmluvnú voľnosť pri určení meny, v ktorej sa platobná operácia vykonáva, čo súvisí s teritoriálnym a menovým rozsahom pôsobnosti zákona podľa § 1 ods. 2. Odsek 4 rieši osobitnú problematiku tzv. dynamickej menovej konverzie (dynamic currency conversion) ponúkanej pri platbe kartou v bankomate alebo na predajnom mieste treťou stranou — typicky prevádzkovateľom terminálu alebo samotným obchodníkom. Zákon ukladá tejto strane prísnu predzmluvnú informačnú povinnosť o všetkých poplatkoch a použitom výmennom kurze a podmieňuje uskutočnenie takejto konverzie výslovným súhlasom platiteľa, čím reaguje na rozšírenú prax, keď boli spotrebitelia pri platbách kartou v zahraničí vystavovaní nevýhodným a netransparentným kurzom bez toho, aby si túto možnosť vedome zvolili.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Sžsk/129/2020](https://www.nssud.sk/rozhodovacia-cinnost/) — 23. 2. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Sžsk-129-2020.md)
+  > „Vzťah medzi bankou, ktorá vedie účet povinného, a Štátnou pokladnicou, ktorá vedie účet žalovanej, je v tomto smere abstraktný. To znamená, že účinky poukázania peňažných prostriedkov bankou Štátnej pokladnici nie sú závislé od toho, či banka tieto peňažné prostriedky odpísala z účtu svojho klienta oprávnene alebo nie. Ak banka nesprávnou aplikáciou § 225k ods. 3 zákona č. 461/2003 Z. z. odpíše z účtu povinného peňažné prostriedky, ktoré nemali podliehať vymáhaniu pohľadávky, môže ísť z jej strany o neautorizovanú alebo chybnú platobnú operáciu (§ 3 ods. 1 a 2 a § 9 zákona č. 492/2009 Z. z. o platobných službách v znení neskorších predpisov), prípadne aj porušenie iných povinností zo záväzkového vzťahu medzi ňou a klientom (majiteľom účtu). Zodpovednosť za toto porušenie si tak klient (majiteľ účtu) má uplatňovať voči banke.“
+
 ### § 3a
 
 **Doslovné znenie:**

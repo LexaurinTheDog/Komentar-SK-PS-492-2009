@@ -32,6 +32,11 @@ Zásadný je záverečný dovetok odseku 1, podľa ktorého sa táto (objektívn
 
 Odsek 2 explicitne rozširuje nárok na nápravu aj na situácie, keď bol platobný príkaz podaný prostredníctvom poskytovateľa platobných iniciačných služieb (PISP), čím sa zabezpečuje, že zavedenie tretej strany do platobného reťazca nezhoršuje postavenie používateľa. Súčasne odkazuje na § 11 ods. 1 a § 22 ods. 1, ktoré konkretizujú, kto — poskytovateľ vedúci účet, alebo PISP — v konečnom dôsledku znáša zodpovednosť voči platiteľovi, pričom vzťah medzi poskytovateľom vedúcim účet a PISP sa rieši regresne.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Sžsk/129/2020](https://www.nssud.sk/rozhodovacia-cinnost/) — 23. 2. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Sžsk-129-2020.md)
+  > „Ak banka nesprávnou aplikáciou § 225k ods. 3 zákona č. 461/2003 Z. z. odpíše z účtu povinného peňažné prostriedky, ktoré nemali podliehať vymáhaniu pohľadávky, môže ísť z jej strany o neautorizovanú alebo chybnú platobnú operáciu (§ 3 ods. 1 a 2 a § 9 zákona č. 492/2009 Z. z. o platobných službách v znení neskorších predpisov), prípadne aj porušenie iných povinností zo záväzkového vzťahu medzi ňou a klientom (majiteľom účtu). Zodpovednosť za toto porušenie si tak klient (majiteľ účtu) má uplatňovať voči banke. Tým však nie sú dotknuté účinky vykonaného poukázania a pripísania peňažných prostriedkov na účet žalovanej.“
+
 ### § 10
 
 **Doslovné znenie:**
